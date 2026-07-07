@@ -1,2 +1,1 @@
-# e-vehicle
-It's demo repo for the learning
+This is main branch, this is readme file that is in main branch
